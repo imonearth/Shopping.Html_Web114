@@ -1,0 +1,60 @@
+
+<!--Lex Williams: 10.24.2025-->
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Week 3 - Shopping Excercise</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #d2d2d2;
+        }
+        h1 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-weight: bold;
+            color: #333;
+        }
+
+        h2{ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            color: gray;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1> Lex Williams 10.24.2025 </h1> <br>
+<h2>Week 3 Project - If statements, Comparison Operators </h2>
+
+    <script>
+        // Step 1: prompt function to ask question
+        let total = prompt("What is your shopping total?");
+        
+       
+        total = parseFloat(total);
+
+        // Step 2:  confirm function shows the total and prompts continue
+        let confirmed = confirm("Your total is $" + total + ". Click OK to continue.");
+       
+        //"if"- checks total, and provides discount
+         if (confirmed) {
+            // Step 3: If total > 100 = 20%
+            if (total >= 100) {
+                alert("20% off");
+            }
+            // Step 4: if total > 50 = 10%
+            else if (total >= 50) {
+                alert("10% off");
+            }
+            // Step 5: if to < 50 = no discount
+            else {
+                alert("No discount.");
+            }
+        }
+    </script>
+
+</body>
+</html>
